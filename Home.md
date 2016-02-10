@@ -7,6 +7,7 @@ Actualment aquesta extensió s'ha dividit en dues:
 Versió reescrita des de zero amb les mateixes funcionalitats a la qual se li fan millores contínues. Fan el desenvolupament al GitHub: https://github.com/moonstonemedia/Simple-Calendar
 
 A tenir en compte:
+
 1.- Les cadenes d'idioma del Simple Calendar són totalment noves, per tant, hem de tornar a fer la traducció des de zero (té més de 300 cadenes).
 2.- Projectes de traducció:
 - https://translate.wordpress.org/locale/ca/default/wp-plugins/legacy-google-calendar-events (No conté les cadenes. S'hauria de fer l'actualització via poedit).
